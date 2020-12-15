@@ -1,0 +1,1 @@
+Utilizo TailwindCSS com NuxtJS
